@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon & Spa Sandy Armani</title>
+
+<style>
+/* ===== TODO EL CSS ORIGINAL (SIN MODIFICAR) ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(rgba(18, 17, 22, 0.55), rgba(0,0,0,0.55)),
+        url("img/imagen\ dos.jpg") center/cover fixed no-repeat;
+    color: #fff;
+    backdrop-filter: blur(2px);
+}
+
+nav {
+    background: rgba(114, 17, 74, 0.55);
+    backdrop-filter: blur(8px);
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: rgb(253, 248, 252);
+    text-decoration: none;
+    margin: 0 25px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.hero h1 {
+    margin-top: 0;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 20px 80px;
+    text-align: center;
+}
+
+.hero h1,
+.hero p,
+h2,
+.card h3 {
+    background: linear-gradient(
+        135deg,
+        rgba(0, 255, 180, 0.75),
+        rgba(255, 0, 200, 0.75),
+        rgba(255, 200, 0, 0.75)
+    );
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 15px;
+    animation: moverTexto 3s ease-in-out infinite;
+}
+
+h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 70px;
+    color: #ff66d4;
+}
+
+.video-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+iframe {
+    width: 80%;
+    max-width: 900px;
+    height: 420px;
+    border-radius: 20px;
+}
+
+.contenedor-blur {
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.45);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 0 20px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 30px;
+}
+
+.card {
+    background: rgba(255, 0, 140, 0.35);
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.precios {
+    max-width: 700px;
+    margin: 40px auto;
+    background: rgba(0,0,0,0.45);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.contacto {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: rgba(0,0,0,0.45);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+input, textarea {
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #ff4fc9;
+}
+
+button {
+    background: linear-gradient(90deg, #ff00aa, #8800ff);
+    border: none;
+    padding: 16px;
+    border-radius: 14px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#checkMensaje {
+    display: none;
+    margin-top: 12px;
+    color: #0aff0a;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+#error {
+    display: none;
+    color: #ff4f4f;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 0, 149, 0.55);
+}
+
+/* ✅ SOLO SE AGREGA ESTA LÍNEA PARA EL TÍTULO */
+.hero h1 { font-size: 80px; }
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#galeria">Galería</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+<h1>Salon & Spa Sandy Armani</h1>
+<p>Transformando tu belleza con estilo, glamour y elegancia</p>
+</section>
+
+<h2>Video Promocional</h2>
+<div class="video-section">
+<iframe src="videos/maquillaje_morena.mp4" allowfullscreen></iframe>
+</div>
+
+<h2 id="galeria">Galería</h2>
+<div class="contenedor-blur">
+<div class="galeria">
+<img src="img/peinado.jpg">
+<img src="img/pedicure.jpg">
+<img src="img/tinte3.webp">
+<img src="img/maquillaje 2.avif">
+<img src="img/cortes.avif">
+</div>
+</div>
+
+<h2 id="servicios">Servicios</h2>
+<div class="servicios">
+<div class="card"><h3>Peinados Profesionales</h3></div>
+<div class="card"><h3>Manicure & Pedicure</h3></div>
+<div class="card"><h3>Tintes & Coloración</h3></div>
+<div class="card"><h3>Maquillaje</h3></div>
+<div class="card"><h3>Cortes profesionales </h3></div>
+</div>
+
+
+<h2>Lista de Precios</h2>
+<div class="precios">
+<p>Manicure: S/ 25</p>
+<p>Pedicure: S/ 35</p>
+<p>Tinte: S/ 80</p>
+<p>Maquillaje: S/ 60</p>
+<p>Cortes profesio: S/ 120</p>
+<p><strong>Forma de pago:</strong></p>
+<p>Efectivo / Transferencia / Yape / Plin / Tarjeta</p>
+</div>
+
+<h2 id="contacto">Contacto</h2>
+<div class="contacto">
+<form onsubmit="return validarFormulario();">
+
+<label>Nombre <input type="checkbox" id="chkNombre"></label>
+<input type="text" id="nombre">
+
+<label>Correo <input type="checkbox" id="chkCorreo"></label>
+<input type="email" id="correo">
+
+<label>Mensaje <input type="checkbox" id="chkMensaje"></label>
+<textarea id="mensaje"></textarea>
+
+<label>Enviar <input type="checkbox" id="chkEnviar"></label>
+<button type="submit">Enviar</button>
+
+<p id="error">❌ Complete correctamente todos los campos</p>
+<div id="checkMensaje">✔ Mensaje enviado con éxito</div>
+
+</form>
+</div>
+
+<footer>
+© 2025 Salon & Spa Sandy Armani – Todos los derechos reservados
+</footer>
+
+<script>
+function validarFormulario() {
+    const nombre = document.getElementById("nombre").value.trim();
+    const correo = document.getElementById("correo").value.trim();
+    const mensaje = document.getElementById("mensaje").value.trim();
+    const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (nombre === "" || mensaje === "" || !emailValido.test(correo)) {
+        document.getElementById("error").style.display = "block";
+        return false;
+    }
+
+    document.getElementById("error").style.display = "none";
+    document.getElementById("checkMensaje").style.display = "block";
+
+    chkNombre.checked = chkCorreo.checked = chkMensaje.checked = chkEnviar.checked = true;
+    return false;
+}
+</script>
+
+</body>
+</html>
